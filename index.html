@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Teknisi Jaringan &amp; Hardware</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#beranda" class="brand">NETTECH // SYNC</a>
+    <nav class="topnav">
+      <a href="#beranda">Beranda</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#kontak">Kontak</a>
+      <a href="#kontak" class="btn-outline">Hubungi Saya</a>
+    </nav>
+    <button type="button" id="toggleSidebar" class="menu-btn" aria-label="Menu Proyek">
+      Proyek
+    </button>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <p class="sidebar-label">PROYEK TEKNIS</p>
+      <ul class="project-menu">
+        <li>
+          <button type="button" class="project-item active" data-target="card-lan">
+            <span class="num">01 //</span>
+            <span class="title">Enterprise LAN Deployment</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="project-item" data-target="card-server">
+            <span class="num">02 //</span>
+            <span class="title">Server Rack Infrastructure</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="project-item" data-target="card-fiber">
+            <span class="num">03 //</span>
+            <span class="title">Fiber Optic Backbone Setup</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="project-item" data-target="card-security">
+            <span class="num">04 //</span>
+            <span class="title">Network Security Audit</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="project-item" data-target="card-linux">
+            <span class="num">05 //</span>
+            <span class="title">Linux Server Migration</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="project-item" data-target="card-lab">
+            <span class="num">06 //</span>
+            <span class="title">Hardware Diagnostic Lab</span>
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <section id="beranda" class="hero">
+        <p class="eyebrow">TEKNISI JARINGAN &amp; HARDWARE KOMPUTER</p>
+        <h1>Membangun &amp; Mengamankan Infrastruktur Jaringan Andal</h1>
+        <p class="lead">
+          Spesialis instalasi jaringan LAN/WAN, troubleshooting hardware komputer,
+          administrasi server Linux/Windows, dan manajemen perangkat kerja.
+        </p>
+        <div class="cta-group">
+          <a href="#kontak" class="btn-primary">Konsultasi Proyek</a>
+          <a href="files/cv.pdf" class="btn-secondary" download>Unduh CV / Portofolio</a>
+        </div>
+      </section>
+
+      <section id="keahlian" class="section">
+        <h2 class="section-label">KEAHLIAN TEKNIS UTAMA</h2>
+        <div class="badges">
+          <span class="badge">LAN/WAN Networking</span>
+          <span class="badge">Hardware Troubleshooting</span>
+          <span class="badge">Linux &amp; Windows Admin</span>
+          <span class="badge">Fiber Optic &amp; Cabling</span>
+          <span class="badge">Network Security</span>
+          <span class="badge">Server Virtualization</span>
+          <span class="badge">Wireless Infrastructure</span>
+        </div>
+      </section>
+
+      <section id="proyek" class="section">
+        <h2 class="section-heading">Proyek &amp; Instalasi Terbaru</h2>
+        <div class="cards">
+          <article id="card-lan" class="card highlight">
+            <div class="card-body">
+              <h3>Instalasi Rack Server &amp; LAN Enterprise</h3>
+              <p>
+                Pemasangan rack server, patch panel, konfigurasi switch, dan manajemen
+                kabel terstruktur untuk jaringan kantor multi-lantai.
+              </p>
+              <div class="tags">
+                <span>Switch Config</span>
+                <span>Structured Cabling</span>
+                <span>VLAN Segment</span>
+              </div>
+            </div>
+            <img src="images/proyek-lan.jpg" alt="Instalasi rack server dan kabel LAN" />
+          </article>
+
+          <article id="card-server" class="card">
+            <div class="card-body">
+              <h3>Migrasi Server &amp; Troubleshooting Hardware</h3>
+              <p>
+                Diagnostik kerusakan motherboard, optimasi server Linux, serta penataan
+                sistem backup dan penyimpanan jaringan lokal.
+              </p>
+              <div class="tags">
+                <span>Linux Ubuntu</span>
+                <span>Hardware Diagnostics</span>
+                <span>NAS Storage</span>
+              </div>
+            </div>
+            <img src="images/proyek-server.jpg" alt="Perawatan motherboard dan server" />
+          </article>
+        </div>
+      </section>
+
+      <section id="kontak" class="section contact">
+        <h2 class="section-heading">Kontak</h2>
+        <p class="lead">Tersedia untuk instalasi jaringan, perawatan komputer, dan proyek teknis.</p>
+        <div class="cta-group">
+          <a href="https://wa.me" class="btn-primary" target="_blank" rel="noopener">
+            Chat WhatsApp
+          </a>
+          <a href="mailto:emailkamu@contoh.com" class="btn-secondary">Kirim Email</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
