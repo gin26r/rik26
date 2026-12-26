@@ -35,7 +35,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: rgba(11, 18, 32, 0.94);
+  background: rgba(255, 255, 255, 0.94);
   border-bottom: 1px solid var(--border);
   backdrop-filter: blur(8px);
 }
@@ -180,7 +180,7 @@ body {
 
 .btn-primary {
   background: var(--accent);
-  color: #06202b;
+  color: #ffffff;
 }
 
 .btn-secondary {
